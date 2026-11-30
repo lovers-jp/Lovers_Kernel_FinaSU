@@ -1,4 +1,4 @@
-# Lovers_Kernel_FinaSU
+# Lovers Kernel FinaSU
 
 **A custom Pixel kernel with adaptive tuning support.**
 
